@@ -1,0 +1,16 @@
+.env
+*.env
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+output/
+raw/
+tmp/
